@@ -59,7 +59,10 @@ resource "aws_nat_gateway" "nat" {
 
 resource "aws_route_table" "public" {
   vpc_id = aws_vpc.main.id
-  route { cidr_block = "0.0.0.0/0", gateway_id = aws_internet_gateway.igw.id }
+  route {
+    cidr_block = "0.0.0.0/0"
+    gateway_id = aws_internet_gateway.igw.id
+  }
   tags = merge(local.common_tags, { Name = "${var.project_name}-public-rt" })
 }
 
@@ -72,7 +75,10 @@ resource "aws_route_table_association" "public" {
 resource "aws_route_table" "private" {
   count  = 2
   vpc_id = aws_vpc.main.id
-  route { cidr_block = "0.0.0.0/0", nat_gateway_id = aws_nat_gateway.nat[count.index].id }
+  route {
+    cidr_block = "0.0.0.0/0"
+    nat_gateway_id = aws_nat_gateway.nat[count.index].id
+  }
   tags = merge(local.common_tags, { Name = "${var.project_name}-private-rt-${count.index + 1}" })
 }
 
@@ -86,8 +92,18 @@ resource "aws_security_group" "alb" {
   name        = "${var.project_name}-alb-sg"
   description = "HTTP ingress to the public load balancer"
   vpc_id      = aws_vpc.main.id
-  ingress { from_port = 80, to_port = 80, protocol = "tcp", cidr_blocks = ["0.0.0.0/0"] }
-  egress  { from_port = 0, to_port = 0, protocol = "-1", cidr_blocks = ["0.0.0.0/0"] }
+  ingress {
+    from_port   = 80
+    to_port     = 80
+    protocol    = "tcp"
+    cidr_blocks = ["0.0.0.0/0"]
+  }
+  egress {
+    from_port   = 0
+    to_port     = 0
+    protocol    = "-1"
+    cidr_blocks = ["0.0.0.0/0"]
+  }
   tags = local.common_tags
 }
 
@@ -101,7 +117,12 @@ resource "aws_security_group" "web" {
     protocol        = "tcp"
     security_groups = [aws_security_group.alb.id]
   }
-  egress { from_port = 0, to_port = 0, protocol = "-1", cidr_blocks = ["0.0.0.0/0"] }
+  egress {
+    from_port   = 0
+    to_port     = 0
+    protocol    = "-1"
+    cidr_blocks = ["0.0.0.0/0"]
+  }
   tags = local.common_tags
 }
 
@@ -188,7 +209,9 @@ resource "aws_autoscaling_policy" "cpu_target" {
   autoscaling_group_name = aws_autoscaling_group.web.name
   policy_type            = "TargetTrackingScaling"
   target_tracking_configuration {
-    predefined_metric_specification { predefined_metric_type = "ASGAverageCPUUtilization" }
+    predefined_metric_specification {
+      predefined_metric_type = "ASGAverageCPUUtilization"
+    }
     target_value = 60
   }
 }
