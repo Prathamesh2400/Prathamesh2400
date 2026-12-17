@@ -1,0 +1,32 @@
+name: Terraform checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  fmt-validate:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        project:
+          - aws-high-availability-webapp
+          - aws-secure-static-site
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.9.8
+      - name: Terraform format
+        working-directory: ${{ matrix.project }}
+        run: terraform fmt -check -recursive
+      - name: Terraform init
+        working-directory: ${{ matrix.project }}
+        run: terraform init -backend=false
+      - name: Terraform validate
+        working-directory: ${{ matrix.project }}
+        run: terraform validate
