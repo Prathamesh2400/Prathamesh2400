@@ -24,6 +24,11 @@ A two-Availability-Zone architecture with a public Application Load Balancer, pr
 ### 2. [Secure Static Website Hosting with S3 and CloudFront](./aws-secure-static-site/)
 A private S3 origin protected by Block Public Access and served through CloudFront Origin Access Control (OAC), with HTTPS redirect and a least-privilege bucket policy.
 
+## Other projects
+
+- [Cinema Surf — Movie Discovery UI](https://github.com/Prathamesh2400/cinema-surf-project) — React, TypeScript, Vite, and a Netflix-inspired browsing interface.
+- [3D Uniform Configurator](https://github.com/Prathamesh2400/tshirt) — interactive 3D model preview and customization using HTML, CSS, JavaScript, and model-viewer.
+
 ## Skills represented
 AWS (EC2, VPC, IAM, S3, CloudFront, ALB, Auto Scaling, CloudWatch) · Terraform · Linux · Docker · Git · CI/CD fundamentals · Python · SQL
 
