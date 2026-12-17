@@ -1,84 +1,22 @@
-# Hi, I'm Prathamesh Kulkarni 👋
+# Prathamesh Kulkarni — Cloud & DevOps Portfolio
 
-### Cloud Engineer Intern | AWS Certified Solutions Architect – Associate
+This repository contains hands-on AWS infrastructure projects using Terraform, with sample application assets and deployment documentation.
 
-I'm a Computer Science graduate building practical skills in **AWS Cloud, Linux, and DevOps**. I enjoy learning how cloud infrastructure is designed, deployed, secured, and monitored.
+## Projects
 
-- 🔭 Currently working as a **Cloud Engineer Intern** at Arvikul Technologies Pvt. Ltd.
-- ☁️ Interested in **Cloud Engineering, AWS, and DevOps** opportunities.
-- 📜 AWS Certified Solutions Architect – Associate
-- 🌱 Continuously improving my skills in Linux, Docker, Git, CI/CD, and cloud infrastructure.
-- 📍 India
+### 1. [Highly Available Web Application on AWS](./aws-high-availability-webapp/)
+A two-Availability-Zone architecture with a public Application Load Balancer, private EC2 Auto Scaling Group, NAT gateways, and CloudWatch monitoring.
 
----
+### 2. [Secure Static Website Hosting with S3 and CloudFront](./aws-secure-static-site/)
+A private S3 origin protected by Block Public Access and served through CloudFront Origin Access Control (OAC), with HTTPS redirect and least-privilege bucket policy.
 
-## 🛠️ Technical Skills
+## Tools and concepts
+- AWS: VPC, EC2, ALB, Auto Scaling, S3, CloudFront, IAM, CloudWatch
+- Infrastructure as Code: Terraform
+- Operations: Linux, AWS CLI, Git, GitHub Actions
 
-| Area | Technologies |
-|---|---|
-| Cloud | AWS: EC2, VPC, IAM, EBS, EFS, S3, Route 53 |
-| DevOps & Automation | Linux, Docker, Git, GitLab, CI/CD fundamentals, Shell Scripting |
-| Networking & Systems | Linux Administration, TCP/IP, Subnets, Security Groups |
-| Programming & Databases | Python, C++, SQL, MySQL |
-| Concepts | Cloud Architecture, IaaS, Infrastructure Monitoring |
+## Getting started
+Choose a project folder and follow its README. Install Terraform and AWS CLI, configure a dedicated AWS identity, review `terraform plan`, and only then apply. **These projects are source-code examples and have not been deployed to an AWS account.** AWS resources can incur charges. Run the documented cleanup steps when finished.
 
----
-
-## ☁️ Cloud Projects
-
-### 1. Highly Available Web Application on AWS
-- Designed a highly available web application architecture on AWS.
-- Used Amazon EC2 instances behind an Application Load Balancer for traffic distribution.
-- Configured an Auto Scaling Group to support changing workloads.
-- Designed a VPC with multiple subnets and security groups.
-- Used Amazon CloudWatch for monitoring.
-- **Key concepts:** High availability, scalability, load balancing, VPC design, monitoring.
-
-### 2. Secure Static Website Hosting on AWS using S3 and IAM
-- Implemented static website hosting using Amazon S3.
-- Configured IAM users, roles, and policies based on least-privilege principles.
-- Secured S3 buckets with bucket policies and access controls.
-- Integrated Amazon CloudFront for content delivery.
-- **Key concepts:** Object storage, IAM, access control, security, content delivery.
-
-> Project descriptions reflect the work listed in my CV. I’m progressively adding reproducible source code, architecture diagrams, and setup instructions to my repositories.
-
----
-
-## 💼 Experience
-
-**Cloud Engineer Intern — Arvikul Technologies Pvt. Ltd.**  
-`July 2025 – Present` | Pune, India
-
-- Work on AWS cloud infrastructure deployment and operations.
-- Deploy and manage applications on Amazon EC2 using Linux.
-- Configure VPCs, subnets, route tables, and security groups.
-- Work with EBS storage and support shared-storage configurations.
-- Support DNS routing using Amazon Route 53.
-- Assist with CI/CD pipelines and Docker-based deployments.
-- Monitor cloud resources and assist with troubleshooting.
-
----
-
-## 🎓 Education
-
-**B.Tech in Computer Science** — Shivaji University, Kolhapur  
-2022–2026 | **68%**
-
----
-
-## 📜 Certification
-
-- **AWS Certified Solutions Architect – Associate**
-
----
-
-## 🤝 Connect with Me
-
-- LinkedIn: [Prathamesh Kulkarni](https://www.linkedin.com/in/prathamesh-kulkarni-150b39352)
-- Email: [prathameshk878@gmail.com](mailto:prathameshk878@gmail.com)
-- GitHub: [@Prathamesh2400](https://github.com/Prathamesh2400)
-
----
-
-*Thanks for visiting my profile! I'm open to entry-level Cloud and DevOps opportunities, collaboration, and learning from the developer community.*
+## About
+Prathamesh Kulkarni — AWS Certified Solutions Architect – Associate; Cloud Engineer Intern. See [my GitHub profile](https://github.com/Prathamesh2400) and [LinkedIn](https://www.linkedin.com/in/prathamesh-kulkarni-150b39352).
