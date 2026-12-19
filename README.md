@@ -1,40 +1,37 @@
-# Hi, I'm Prathamesh Kulkarni 👋
+# Prathamesh Kulkarni
 
-**Cloud Engineer Intern | AWS Certified Solutions Architect – Associate**
+**AWS Certified Solutions Architect – Associate | Cloud & DevOps**
 
-Computer Science graduate focused on AWS Cloud and DevOps. I work with AWS infrastructure concepts, Linux, Docker, Git, and CI/CD fundamentals. This repository is my hands-on portfolio of cloud infrastructure projects.
+Computer Science graduate building practical skills in AWS infrastructure, Linux, Terraform, containers and CI/CD. This profile highlights documented, reproducible portfolio projects. I distinguish infrastructure code from resources that have actually been deployed and tested.
 
-- ☁️ Focus: AWS Cloud, Infrastructure as Code, DevOps
-- 📜 Certification: AWS Certified Solutions Architect – Associate
-- 💼 Current role: Cloud Engineer Intern, Arvikul Technologies Pvt. Ltd.
-- 📍 India
-- 🔗 [LinkedIn](https://www.linkedin.com/in/prathamesh-kulkarni-150b39352) · [Email](mailto:prathameshk878@gmail.com)
-
----
-
-# AWS & DevOps Portfolio
-
-This repository contains hands-on AWS infrastructure projects using Terraform, with sample application assets and deployment documentation.
-
-## Projects
-
-### 1. [Highly Available Web Application on AWS](./aws-high-availability-webapp/)
-A two-Availability-Zone architecture with a public Application Load Balancer, private EC2 Auto Scaling Group, NAT gateways, and CloudWatch monitoring.
-
-### 2. [Secure Static Website Hosting with S3 and CloudFront](./aws-secure-static-site/)
-A private S3 origin protected by Block Public Access and served through CloudFront Origin Access Control (OAC), with HTTPS redirect and a least-privilege bucket policy.
-
-## Other projects
-
-- [Cinema Surf — Movie Discovery UI](https://github.com/Prathamesh2400/cinema-surf-project) — React, TypeScript, Vite, and a Netflix-inspired browsing interface.
-- [3D Uniform Configurator](https://github.com/Prathamesh2400/tshirt) — interactive 3D model preview and customization using HTML, CSS, JavaScript, and model-viewer.
-
-## Skills represented
-AWS (EC2, VPC, IAM, S3, CloudFront, ALB, Auto Scaling, CloudWatch) · Terraform · Linux · Docker · Git · CI/CD fundamentals · Python · SQL
-
-## Run locally / deploy
-Choose a project folder and follow its README. Install Terraform and AWS CLI, configure a dedicated AWS identity, review `terraform plan`, and only then apply. **These projects are source-code examples and have not been deployed to an AWS account.** AWS resources can incur charges. Run the documented cleanup steps when finished.
+- **Focus:** AWS Cloud, Infrastructure as Code, DevOps
+- **Certification:** AWS Certified Solutions Architect – Associate
+- **Experience:** Cloud Engineer Intern — Arvikul Technologies Pvt. Ltd.
+- **Location:** India
+- **LinkedIn:** [Prathamesh Kulkarni](https://www.linkedin.com/in/prathamesh-kulkarni-150b39352)
+- **Email:** [prathameshk878@gmail.com](mailto:prathameshk878@gmail.com)
 
 ---
 
-*Open to entry-level Cloud and DevOps opportunities, collaboration, and learning from the developer community.*
+## Featured AWS & DevOps projects
+
+| Project | What it demonstrates | Technologies |
+|---|---|---|
+| [Highly Available Web Application on AWS](./aws-high-availability-webapp/) | Multi-AZ network, load balancing, private compute, scaling and monitoring | AWS, EC2, VPC, ALB, Auto Scaling, CloudWatch, Terraform |
+| [Secure Static Website Hosting](./aws-secure-static-site/) | Private object storage served through a controlled CDN origin | AWS S3, CloudFront, OAC, IAM, Terraform |
+| [CI/CD Deployment to AWS EC2](./aws-ec2-cicd/) | Container build, image registry, GitHub Actions OIDC and SSM-based deployment | GitHub Actions, Docker, ECR, EC2, SSM, Terraform |
+
+> **Project status:** These repositories contain infrastructure/application code and deployment instructions. Do not assume a live AWS deployment. Deployment evidence, screenshots and test results should be added only after running the projects in an AWS account.
+
+## Technical skills
+
+- **Cloud:** AWS EC2, VPC, S3, IAM, EBS, CloudFront, Route 53, ALB, Auto Scaling, CloudWatch
+- **Infrastructure as Code:** Terraform
+- **DevOps:** Docker, Git, GitHub Actions, CI/CD fundamentals
+- **Systems & networking:** Linux, Windows, TCP/IP, DNS, subnets, security groups
+- **Programming & data:** Python, C/C++, SQL
+
+I aim to keep each project reproducible, documented, security-conscious and transparent about what has been tested.
+
+---
+*Open to entry-level Cloud, AWS and DevOps opportunities.*
