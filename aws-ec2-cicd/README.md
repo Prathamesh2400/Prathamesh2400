@@ -23,7 +23,7 @@ flowchart LR
 - `app/index.html` — sample static page served by Nginx.
 - `Dockerfile` — packages the sample page into an Nginx container.
 - `infra/` — Terraform for an ECR repository and an SSM-managed EC2 instance.
-- `.github/workflows/deploy.yml` — build, publish and deploy workflow.
+- `/.github/workflows/aws-ec2-cicd.yml` — build, publish and deploy workflow.
 
 ## Prerequisites
 
